@@ -8,6 +8,8 @@ I’ve worked with **Big Tech** including **Meta** with MLH Hacking and **Amazon
 
 I love gyming and currently have a fitness account with over **25,000 followers** and love making banana bread 🍞
 
+(Old Github got disabled :/)
+
 
 
 <h3>personal info</h3>
